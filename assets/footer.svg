@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#A371F7"/></linearGradient>
+  </defs>
+  <path fill="url(#w)" opacity=".25">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 60 C 200 20, 400 100, 600 60 S 1000 20, 1200 60 V120 H0 Z;
+              M0 60 C 200 100, 400 20, 600 60 S 1000 100, 1200 60 V120 H0 Z;
+              M0 60 C 200 20, 400 100, 600 60 S 1000 20, 1200 60 V120 H0 Z"/>
+  </path>
+  <path fill="url(#w)" opacity=".45">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 80 C 250 50, 450 110, 700 80 S 1050 50, 1200 80 V120 H0 Z;
+              M0 80 C 250 110, 450 50, 700 80 S 1050 110, 1200 80 V120 H0 Z;
+              M0 80 C 250 50, 450 110, 700 80 S 1050 50, 1200 80 V120 H0 Z"/>
+  </path>
+  <text x="600" y="44" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#8B98B0" letter-spacing="2">THANKS FOR VISITING</text>
+</svg>

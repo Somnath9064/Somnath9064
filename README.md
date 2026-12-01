@@ -1,27 +1,70 @@
-# 💫 About Me:
-🔭 I’m currently STUDYING<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+<p align="center">
+  <img src="assets/header.svg" alt="Somnath Ghorai: CSE (AI and ML) student at Lovely Professional University, building LexConflict" width="100%">
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/somnath-ghorai-084076282/"><img src="https://img.shields.io/badge/LinkedIn-Somnath%20Ghorai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://doi.org/10.5281/zenodo.24673800"><img src="https://img.shields.io/badge/Paper-Zenodo%20DOI-1F6FEB?style=for-the-badge&logo=zenodo&logoColor=white" alt="Research paper on Zenodo"></a>
+  <img src="https://komarev.com/ghpvc/?username=Somnath9064&style=for-the-badge&color=6E40C9&label=PROFILE+VIEWS" alt="Profile views">
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/somnath-ghorai-084076282/) 
+## About me
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=plastic&logo=adonisjs&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Somnath9064&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Somnath9064&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Somnath9064&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+- 🎓 **CSE (AI & ML)** student at **Lovely Professional University**
+- 🔭 Building **LexConflict**, an AI system that finds contradictions across legal documents and proves each one with exact quotes
+- 📄 Co-author of a research paper on cross-document legal conflict detection, published on **Zenodo**
+- 🌱 Currently going deeper into **large language models, agentic AI and retrieval-augmented generation**
+- 💬 Ask me about **LLM verification, RAG pipelines, Python and machine learning**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Somnath9064&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Featured project
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.24673800">
+    <img src="assets/lexconflict.svg" alt="LexConflict: finds contradictions across a case file, proves each with exact quotes, a second AI verifies, a person decides" width="100%">
+  </a>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Somnath9064&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- **What it does:** reads an FIR, witness statements and reports, finds where they disagree, and shows both exact quotes for every conflict.
+- **How it stays trustworthy:** a quote gate in code (word-for-word match), a blind second-AI verifier, and a human who makes the final call.
+- **Built with:** Python, FastAPI, React + TypeScript, SQLite, BM25 + embeddings (RAG), Groq gpt-oss-120b, Gemini 2.5 Flash, Qwen 2.5 via Ollama.
 
----
-[![](https://visitcount.itsvg.in/api?id=Somnath9064&icon=0&color=0)](https://visitcount.itsvg.in)
+## Publication
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+> **Nirmalkar, P., & Ghorai, S. (2026).** *AI-Based Cross-Document Legal Conflict Detection and Evidence-Based Reasoning.* Zenodo.
+> [https://doi.org/10.5281/zenodo.24673800](https://doi.org/10.5281/zenodo.24673800)
+
+## Tech stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,ts,html&theme=dark" alt="Python, Java, C, C++, JavaScript, TypeScript, HTML">
+</p>
+
+**AI, ML and data**
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,anaconda&theme=dark" alt="PyTorch, TensorFlow, Anaconda">
+  &nbsp;<sub>plus pandas, Matplotlib, LLM APIs (Groq, Gemini) and Ollama</sub>
+</p>
+
+**Web, backend and tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,adonis,mysql,sqlite,docker,git,github,vscode&theme=dark" alt="FastAPI, React, AdonisJS, MySQL, SQLite, Docker, Git, GitHub, VS Code">
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Somnath9064&hide_border=true&background=0D1117&ring=3B82F6&fire=A371F7&currStreakLabel=9CC3FF&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B98B0&stroke=1F2A44" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Somnath9064/Somnath9064/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Somnath9064/Somnath9064/output/github-snake.svg">
+    <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Somnath9064/Somnath9064/output/github-snake-dark.svg">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Thanks for visiting" width="100%">
+</p>
